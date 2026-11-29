@@ -8,9 +8,9 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default"/>
 <meta name="apple-mobile-web-app-title" content="Bilancio"/>
 <meta name="description" content="Bilancio: spese, categorie personalizzabili e statistiche per periodo."/>
-<link rel="manifest" href="manifest.webmanifest"/>
-<link rel="apple-touch-icon" href="icon-192.png"/>
-<title>Bilancio — v0.19.0</title>
+<link rel="manifest" href="manifest.webmanifest?v=21-1"/>
+<link rel="apple-touch-icon" href="icon-192.png?v=21-1"/>
+<title>Bilancio — v0.21.1</title>
 <style>
 :root{color-scheme:light;--page:#f6f7f9;--white:#fff;--ink:#182331;--muted:#718094;--line:#e7ecf0;--teal:#0e8d80;--deep:#086a63;--tealbg:#e4f5f1;--red:#d95a58;--redbg:#fff0ee;--blue:#5e80bd;--shadow:0 12px 35px rgba(18,39,55,.04);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 *{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font-size:14px}button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.app{display:flex;min-height:100vh}.sidebar{width:232px;background:#fff;border-right:1px solid var(--line);padding:28px 14px;position:sticky;top:0;height:100vh;flex-shrink:0;display:flex;flex-direction:column}.brand{display:flex;gap:11px;align-items:center;margin:0 8px 38px;font-size:21px;font-weight:800;letter-spacing:-.8px}.brandlogo{width:34px;height:34px;border-radius:12px;background:var(--teal);display:grid;place-items:center;color:white;font-size:20px}.navitem{display:flex;align-items:center;width:100%;gap:12px;border:0;padding:12px 14px;border-radius:12px;text-align:left;background:transparent;color:#6c7886;font-weight:600;margin:3px 0}.navitem:hover,.navitem.active{background:#e6f4f1;color:var(--deep)}.navitem .glyph{font-size:18px;width:24px;text-align:center}.sidefoot{margin-top:auto;border-radius:14px;padding:14px;background:#f1f6f5;color:#5c6d77;font-size:12px;line-height:1.5}.stage{width:100%;min-width:0;max-width:1260px;margin:auto;padding:30px 42px 100px}.topline{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:26px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;font-weight:750;color:var(--teal)}h1{font-size:30px;letter-spacing:-1.1px;line-height:1.12;margin:8px 0 7px;font-weight:800}h2{font-size:18px;letter-spacing:-.4px;margin:0}h3{font-size:14px;margin:0;font-weight:750}.subtitle{color:var(--muted);font-size:13px;margin:0}.controls{display:flex;gap:10px;align-items:center}.monthnav{display:flex;align-items:center;gap:4px;background:white;border:1px solid var(--line);border-radius:12px;padding:5px;white-space:nowrap}.monthnav button{background:none;border:0;border-radius:8px;width:30px;height:30px;font-size:21px;color:#7b8792}.monthnav button:hover{background:#edf2f3}.monthnav strong{font-size:13px;min-width:116px;text-align:center}.btn{border:1px solid transparent;border-radius:11px;min-height:39px;padding:10px 15px;font-weight:700;background:var(--teal);color:white;display:inline-flex;gap:8px;align-items:center;justify-content:center}.btn:hover{filter:brightness(.95)}.btn.alt{background:white;color:#445366;border-color:var(--line)}.btn.light{background:var(--tealbg);color:var(--deep)}.btn.danger{background:#fff0ef;color:#bb4e4c}.btn.small{padding:7px 10px;min-height:30px;font-size:12px}.btn.squish{min-height:34px}.grid{display:grid;gap:16px}.cards3{grid-template-columns:repeat(3,minmax(0,1fr))}.cards2{grid-template-columns:repeat(2,minmax(0,1fr))}.tile,.panel{border:1px solid var(--line);background:white;border-radius:18px;box-shadow:var(--shadow)}.tile{padding:20px}.tile .lab{font-size:12px;color:var(--muted);font-weight:650}.amount{font-size:28px;font-weight:800;margin:14px 0 10px;letter-spacing:-1px}.tiny{font-size:12px;color:var(--muted)}.positive{color:var(--teal)}.negative{color:var(--red)}.panel{padding:22px}.sectionrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 18px}.split{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;margin-top:16px}.barouter{height:9px;background:#eef2f4;border-radius:999px;overflow:hidden}.barfill{height:100%;background:var(--teal);border-radius:999px;transition:width .2s}.barfill.warn{background:#e4a74e}.barfill.over{background:var(--red)}.catrow{margin:0 0 19px}.cathead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:10px}.cathead strong{font-size:13px}.cathead small{color:var(--muted)}.movement{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #f0f2f4}.movement:last-child{border-bottom:0}.symbol{width:41px;height:41px;background:#f0f5f4;border-radius:12px;display:grid;place-items:center;font-size:18px;flex-shrink:0}.movement .middle{min-width:0;flex:1}.movement .middle strong{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.movement .middle small{display:block;color:var(--muted);margin-top:4px}.movement .right{font-size:14px;font-weight:800;text-align:right;white-space:nowrap}.movement .actions{display:flex;gap:4px;margin-left:4px}.iconbtn{border:0;background:#f5f7f9;color:#718094;width:30px;height:30px;border-radius:8px}.iconbtn:hover{background:#e5eded}.proposed{background:#f7faf9;border:1px solid #e4efec;border-radius:13px;padding:13px;margin:10px 0}.proposed .phead{display:flex;gap:10px;align-items:center}.proposed .phead .middle{flex:1;min-width:0}.proposed .phead .middle strong{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.proposed .phead .middle small{display:block;margin-top:4px;color:var(--muted);font-size:11px}.proposed .phead .right{font-size:13px;font-weight:800;white-space:nowrap;text-align:right}.proposed .pcontrols{display:flex;justify-content:flex-end;gap:7px;margin-top:11px}.chip{display:inline-flex;align-items:center;background:#ebf6f3;color:#15786f;border-radius:999px;padding:5px 9px;font-size:11px;font-weight:700}.warningchip{background:#fff3e4;color:#a66d21}.sectiontitle{margin:26px 0 15px;display:flex;align-items:center;justify-content:space-between}.hero{background:linear-gradient(118deg,#0a726e,#124d54);color:#fff;border-radius:19px;padding:26px;display:flex;justify-content:space-between;gap:18px;align-items:center;box-shadow:0 12px 25px rgba(10,99,93,.12)}.hero .hlabel{font-size:13px;opacity:.75}.hero .hnum{font-size:36px;letter-spacing:-1.3px;font-weight:850;margin:8px 0}.hero .secondary{font-size:12px;opacity:.88}.heroicon{font-size:36px;opacity:.8}.notice{font-size:12px;color:#68788a;line-height:1.6}.input,.select{width:100%;border:1px solid #dfe6eb;background:white;color:var(--ink);border-radius:11px;padding:11px 12px;min-height:43px;outline:none}.input:focus,.select:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(14,141,128,.12)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.formfield{display:flex;flex-direction:column;gap:7px}.formfield label{font-size:12px;color:#566779;font-weight:750}.formactions{display:flex;justify-content:flex-end;gap:10px;padding-top:8px}.searchbar{display:flex;gap:8px;margin-bottom:14px}.searchbar .input{flex:1}.emptystate{padding:35px 12px;text-align:center;color:var(--muted);font-size:13px}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:16px}.statbar{display:flex;align-items:center;gap:10px;margin-bottom:12px}.statbar .caption{width:75px;flex-shrink:0;font-size:12px;color:#657184}.statbar .value{min-width:65px;text-align:right;font-size:12px;font-weight:700}.trendrow{display:flex;align-items:center;gap:10px;margin-bottom:12px}.trendrow .mon{width:45px;color:#647487;font-size:12px}.trendtrack{flex:1;background:#eef3f4;border-radius:6px;min-width:10px;height:18px;overflow:hidden}.trendfill{background:#65a59c;height:100%}.trendrow b{width:80px;text-align:right;font-size:12px}.budgetline{margin-bottom:17px}.budgetline .cathead{margin-bottom:9px}.budgetitem{display:grid;grid-template-columns:1fr 135px auto;align-items:center;gap:12px;border-top:1px solid var(--line);padding:14px 0}.budgetitem:first-child{border:0}.kpi{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}.kpi .number{font-size:22px;letter-spacing:-.5px;font-weight:800}.settingsrow{border-bottom:1px solid var(--line);padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:16px}.settingsrow:last-child{border:0}.settingsrow strong{display:block;font-size:13px;margin-bottom:4px}.settingsrow small{color:var(--muted)}.modalback{position:fixed;inset:0;z-index:50;background:rgba(17,32,42,.53);display:flex;align-items:center;justify-content:center;padding:16px}.modal{width:min(500px,100%);max-height:95dvh;overflow:auto;border-radius:21px;background:#fff;padding:24px;box-shadow:0 35px 80px rgba(0,0,0,.22)}.modalhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.modalhead h2{font-size:20px}.modal .formgrid{gap:15px}.toggle{display:flex;gap:8px;margin-bottom:17px}.toggle button{background:#eef2f4;border:none;color:#627082;font-weight:800;border-radius:10px;padding:10px 16px;flex:1}.toggle button.active{background:#e6f5f1;color:#07796d}.bottomnav{display:none}.notification{background:#fff8e9;border:1px solid #f3e8d0;border-radius:12px;padding:13px;color:#8f681e;font-size:12px;margin:0 0 18px}.mt{margin-top:16px}.mt24{margin-top:24px}.inlinehint{font-size:12px;color:var(--muted);margin:8px 0}.version{color:#8b9aab;font-size:11px}.checkrow{display:flex;gap:8px;align-items:center;font-size:13px}.checkrow input{accent-color:var(--teal)}
@@ -564,11 +564,21 @@ body:has(.txn-backdrop){overflow-x:hidden}
 .cloud-backup-line small{display:block;color:var(--muted);margin-top:4px}
 .cloud-backup-line .btn{flex:none}
 @media(max-width:720px){.sync-indicator{margin:-3px 0 13px;font-size:10px}}
+/* v0.21 · Indicatore compatto dello stato. In Impostazioni resta il messaggio esteso. */
+#top{position:relative}
+#top.sync-corner-only{min-height:20px}
+.sync-corner{position:absolute;top:7px;right:7px;z-index:12;display:block;width:13px;height:13px;border-radius:50%;background:#EAB308;border:2px solid var(--white);box-shadow:0 0 0 1px rgba(15,23,42,.14)}
+.sync-corner.sync-ok{background:#16A34A}
+.sync-corner.sync-wait{background:#EAB308}
+.sync-corner.sync-danger{background:#DC2626}
+.brandlogo{object-fit:cover;background:transparent;border-radius:10px}
+.sync-indicator[hidden]{display:none!important}
+@media(max-width:720px){.sync-corner{top:6px;right:6px;width:13px;height:13px}}
 </style>
 </head>
 <body>
 <div class="app">
- <aside class="sidebar"><div class="brand"><span class="brandlogo">◈</span> Bilancio</div><nav id="sidenav"></nav><div class="sidefoot">🔒 <b>Bilancio</b><br/>Sincronizzazione disponibile dopo l'accesso nelle Impostazioni.</div></aside>
+ <aside class="sidebar"><div class="brand"><img class="brandlogo" src="icon-192.png?v=21-1" alt="" aria-hidden="true"/> Bilancio</div><nav id="sidenav"></nav><div class="sidefoot">🔒 <b>Bilancio</b><br/>Sincronizzazione disponibile dopo l'accesso nelle Impostazioni.</div></aside>
  <main class="stage"><div id="top"></div><div id="syncindicator" class="sync-indicator" role="status" aria-live="polite"></div><div id="view"></div></main>
 </div>
 <div id="bottomnav" class="bottomnav"></div>
@@ -683,12 +693,17 @@ function syncStatusText(){
  const when=cloudLastSyncedAt||readCloudMeta()?.lastSyncedAt;
  return '● Sincronizzato'+(when?' · ultimo salvataggio '+new Date(when).toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short'}):'');
 }
+function syncIndicatorTone(){
+ if(cloudLastSaveError||cloudMode==='conflict'||(navigator.onLine&&!!cloudError&&cloudMode!=='loggedout'&&cloudMode!=='setup'))return 'sync-danger';
+ if(!navigator.onLine||cloudBusy||cloudDirty||!!readCloudMeta()?.dirty||!cloudReady)return 'sync-wait';
+ return 'sync-ok';
+}
 function refreshSyncIndicator(){
- const el=document.getElementById('syncindicator');if(!el)return;
- const danger=!!cloudLastSaveError||cloudMode==='conflict';
- const warning=danger||!navigator.onLine||cloudDirty||!cloudReady;
- el.className='sync-indicator '+(danger?'sync-danger':warning?'sync-wait':'sync-ok');
- el.textContent=syncStatusText();
+ const tone=syncIndicatorTone(), status=syncStatusText();
+ const el=document.getElementById('syncindicator');
+ if(el){el.hidden=tab!=='settings';el.className='sync-indicator '+tone;el.textContent=status}
+ const dot=document.getElementById('sync-corner');
+ if(dot){dot.className='sync-corner '+tone;dot.setAttribute('aria-label',status);dot.title=status}
 }
 
 function persist(){
@@ -856,6 +871,9 @@ function render(){
   const periodButton=`<button class="home-period" data-action="period" title="Cambia periodo" aria-label="Cambia il periodo"><span class="period-dot" aria-hidden="true"></span><span>${safe(periodLabel())}</span><span aria-hidden="true">⌄</span></button>`;
   document.getElementById('top').innerHTML=(tab==='home'||tab==='analytics')?`<header class="home-header home-header-feature"><span class="home-mark" aria-hidden="true">${tab==='home'?houseIcon:analyticsIcon}</span><div class="home-header-copy"><h1>${labels[tab]}</h1>${renderPeriodAndTagFilters(tab)}</div></header>`:`<header class="home-header ${tab==='transactions'?'movements-header':''}"><div class="home-heading">${back}<h1>${labels[tab]}</h1></div>${periodButton}</header>`;
  }else document.getElementById('top').innerHTML=`<div class="topline"><div><h1>${labels[tab]}</h1></div><div class="controls">${tab==='settings'?'':`<div class="monthnav"><button title="Mese precedente" data-action="prevmonth">‹</button><strong>${safe(monthLabel(state.month))}</strong><button title="Mese successivo" data-action="nextmonth">›</button></div>`}<button class="btn" data-action="add">+ Nuovo movimento</button></div></div>`;
+ const topEl=document.getElementById('top');
+ topEl.classList.toggle('sync-corner-only',['categories','tags','favorites'].includes(tab));
+ if(tab!=='settings'&&tab!=='isybank')topEl.insertAdjacentHTML('beforeend','<span id="sync-corner" class="sync-corner sync-wait" role="img" aria-label="Stato della sincronizzazione"></span>');
  const renderer={home:renderHome,transactions:renderTransactions,analytics:renderAnalytics,budget:renderBudget,settings:renderSettings,categories:renderCategoryManager,tags:renderTagsManager,favorites:renderFavoritesManager,isybank:renderIsybankInbox};
  document.getElementById('view').innerHTML=renderer[tab]();
  if(tab==='transactions')updateTransactionList();
@@ -866,6 +884,25 @@ function mrow(x,editable=false){return `<div class="movement"><div class="symbol
 function progress(used,max){const p=max>0?used/max*100:0;return `<div class="barouter"><div class="barfill ${p>100?'over':p>=85?'warn':''}" style="width:${Math.min(100,p).toFixed(2)}%"></div></div>`}
 // The dashboard date range is inclusive and independent of the calendar-month views.
 // The dashboard tag filter is local to this view: it does not edit transactions or cloud data.
+/* Giorni decrescenti; stesso giorno: ultimo movimento registrato sopra.
+   I vecchi movimenti senza createdAt conservano l'ordine della lista storica. */
+function movementCreatedTime(x){
+ const t=x.createdAt?Date.parse(x.createdAt):NaN;
+ if(Number.isFinite(t))return t;
+ return null;
+}
+function sortMovementsByDay(items){
+ const position=new Map(state.transactions.map((x,i)=>[x.id,i]));
+ return [...items].sort((a,b)=>{
+  const byDay=String(b.date||'').localeCompare(String(a.date||''));
+  if(byDay)return byDay;
+  const timeA=movementCreatedTime(a),timeB=movementCreatedTime(b);
+  if(timeA!==null&&timeB!==null&&timeA!==timeB)return timeB-timeA;
+  if(timeA!==null&&timeB===null)return -1;
+  if(timeB!==null&&timeA===null)return 1;
+  return (position.get(b.id)??-1)-(position.get(a.id)??-1)||String(b.id).localeCompare(String(a.id));
+ });
+}
 const homeSelected=()=>state.transactions.filter(x=>x.date>=state.homeRange.start&&x.date<=state.homeRange.end&&(homeTagId==='all'||(x.tagIds||[]).includes(homeTagId)));
 function renderPeriodAndTagFilters(view){
  const inStats=view==='analytics';
@@ -891,7 +928,7 @@ function balanceMood(income,expense){
  return {key:'sad',face:'😞',label:'Saldo inferiore al 20 per cento delle entrate'};
 }
 
-function renderHome(){const arr=homeSelected().sort((a,b)=>b.date.localeCompare(a.date)||String(b.id).localeCompare(String(a.id)));const income=arr.filter(x=>x.type==='income').reduce((v,x)=>v+Number(x.amount),0);const expense=arr.filter(x=>x.type==='expense').reduce((v,x)=>v+Number(x.amount),0);const saving=income-expense;const mood=balanceMood(income,expense);return `
+function renderHome(){const arr=sortMovementsByDay(homeSelected());const income=arr.filter(x=>x.type==='income').reduce((v,x)=>v+Number(x.amount),0);const expense=arr.filter(x=>x.type==='expense').reduce((v,x)=>v+Number(x.amount),0);const saving=income-expense;const mood=balanceMood(income,expense);return `
  <section class="home-balance ${saving<0?'is-negative':''}" aria-label="Saldo del periodo"><div class="balance-info"><div class="balance-name">Saldo</div><span class="balance-face ${mood.key}" role="img" aria-label="${mood.label}">${mood.face}</span></div><strong class="balance-total">${money(saving)}</strong></section>
  <section class="home-kpis" aria-label="Entrate e uscite nel periodo"><div class="home-kpi income"><div class="kpi-heading">Entrate <span aria-hidden="true">↑</span></div><strong>${money(income)}</strong></div><div class="home-kpi expense"><div class="kpi-heading">Uscite <span aria-hidden="true">↓</span></div><strong>${money(expense)}</strong></div></section>
  
@@ -962,9 +999,8 @@ function movePeriod(amount){const r=state.homeRange;
 function transactionRows(){
  const {start,end}=state.homeRange;
  const query=search.trim().toLocaleLowerCase('it-IT');
- return state.transactions.filter(x=>x.date>=start&&x.date<=end)
-   .filter(x=>(filter==='all'||x.type===filter)&&(tagFilter==='all'||(x.tagIds||[]).includes(tagFilter))&&(!query||(x.title+' '+(x.note||'')+' '+categoryPath(x.categoryId)+' '+txTagNames(x).join(' ')+' '+x.date).toLocaleLowerCase('it-IT').includes(query)))
-   .sort((a,b)=>b.date.localeCompare(a.date)||String(b.id).localeCompare(String(a.id)));
+ return sortMovementsByDay(state.transactions.filter(x=>x.date>=start&&x.date<=end)
+   .filter(x=>(filter==='all'||x.type===filter)&&(tagFilter==='all'||(x.tagIds||[]).includes(tagFilter))&&(!query||(x.title+' '+(x.note||'')+' '+categoryPath(x.categoryId)+' '+txTagNames(x).join(' ')+' '+x.date).toLocaleLowerCase('it-IT').includes(query))));
 }
 function renderTransactionGroups(){
  const arr=transactionRows();
@@ -1029,7 +1065,7 @@ function renderAnalytics(){const arr=analyticsTransactions();const t=statsTotals
  const isExpense=statsTab==='expense',type=statsTab,label=isExpense?'Uscite':'Entrate',amount=isExpense?t.expense:t.income;
  if(statsDrillId){const root=categoryById(statsDrillId);if(root?.type===type){const entries=categoryBreakdown(type,statsDrillId),catTotal=entries.reduce((s,x)=>s+x.amount,0);
   const categoryRecords=arr.filter(x=>x.type===type&&(categoryRoot(x.categoryId)?.id===root.id));
-  const detailRecords=categoryRecords.filter(x=>!statsSubId||x.categoryId===statsSubId).sort((a,b)=>b.date.localeCompare(a.date)||String(b.id).localeCompare(String(a.id)));
+  const detailRecords=sortMovementsByDay(categoryRecords.filter(x=>!statsSubId||x.categoryId===statsSubId));
   const subName=statsSubId===root.id?'Altre spese':categoryTitle(statsSubId);
   const legend=`<div class="stats-legend" aria-label="Seleziona sottocategoria">${entries.map(item=>`<button class="stats-legend-row stats-sub-choice ${statsSubId===item.id?'selected':''}" data-action="statsSub" data-id="${safe(item.id)}" aria-pressed="${statsSubId===item.id}"><span class="legend-dot" style="background:${item.color}"></span><span class="stats-label">${safe(item.name)}</span><span class="stats-share">${catTotal?((item.amount/catTotal)*100).toFixed(1).replace('.',','):'0'}%</span><strong>${money(item.amount)}</strong><span class="stats-chevron">›</span></button>`).join('')}</div>`;
   return `<div class="stats-page">${tabs}<button class="stats-back" data-action="statsBack">‹ Tutte le categorie</button><section class="stats-panel"><div class="stats-title"><span><span class="legend-dot" style="background:${categoryColor(root.id)}"></span>${safe(categoryEmoji(root.id))} ${safe(root.name)}</span></div><div class="stats-donut-block">${donutSvg(entries,catTotal,root.name)}${legend}</div></section><p class="stats-subtext">${amount?((catTotal/amount)*100).toFixed(1).replace('.',',')+'% delle '+label.toLowerCase()+' totali':'Nessun movimento nel periodo'}</p><section class="stats-panel stats-category-movements"><div class="stats-complete-head"><h3>Movimenti ${statsSubId?'· '+safe(subName):'· '+safe(root.name)}</h3><span class="stats-records-count">${detailRecords.length} ${detailRecords.length===1?'movimento':'movimenti'}</span></div>${detailRecords.length?detailRecords.map(x=>`<button type="button" class="stats-detail-row" data-action="edit" data-id="${safe(x.id)}"><span class="stats-detail-emoji">${categoryEmoji(x.categoryId)}</span><span class="stats-detail-copy"><strong>${safe(x.title||x.category)}</strong><small>${formatDate(x.date)} · ${safe(x.categoryId===root.id?'Altre spese':categoryTitle(x.categoryId))}</small></span><strong class="${x.type==='income'?'positive':'negative'}">${x.type==='income'?'+':'−'}${money(x.amount)}</strong></button>`).join(''):'<p class="stats-subtext">Nessun movimento con questi filtri.</p>'}</section></div>`;
@@ -1513,7 +1549,7 @@ function renderSettings(){
  ${settingsGroup('isybank','Notifiche isybank',renderIsybankSettings())}
  ${settingsGroup('personalization','Personalizzazione',personalization)}
  ${settingsGroup('security','Sicurezza',security)}
- <span class="version">Bilancio — v0.20.0 · sincronizzazione, offline e backup</span>
+ <span class="version">Bilancio — v0.21.1 · indicatore e ordine movimenti</span>
  </div>`;
 }
 function shiftMonth(m,n){const [y,mo]=m.split('-').map(Number);const d=new Date(y,mo-1+n,1);return d.getFullYear()+'-'+pad(d.getMonth()+1)}
@@ -1532,7 +1568,7 @@ function syncTxnCategoryIcon(){const cat=document.getElementById('txnCat'),icon=
 function recModal(x=null){const type=x?.type||'expense';openModal(`${modalHeader(x?'Modifica ricorrenza':'Nuova ricorrenza')}<form id="recForm" data-id="${x?.id||''}" class="formgrid"><div class="formfield"><label>Tipo</label><select id="recType" class="select"><option value="expense" ${type==='expense'?'selected':''}>Uscita</option><option value="income" ${type==='income'?'selected':''}>Entrata</option></select></div><div class="formfield"><label>Importo (€) *</label><input id="recAmount" class="input" type="number" required min="0.01" step="0.01" value="${x?.amount??''}"/></div><div class="formfield"><label>Descrizione *</label><input id="recTitle" class="input" required maxlength="90" value="${safe(x?.title||'')}" placeholder="Es. Affitto"/></div><div class="formfield"><label>Giorno del mese (1–28)</label><input id="recDay" class="input" type="number" required min="1" max="28" value="${x?.day??1}"/></div><div class="formfield"><label>Categoria</label><select class="select" id="recCat">${catsFor(type,x?.categoryId||'')}</select></div><div class="formactions" style="grid-column:1/-1"><button class="btn alt" type="button" data-action="close">Annulla</button><button class="btn" type="submit">Salva ricorrenza</button></div></form>`);if(x?.categoryId)document.getElementById('recCat').value=x.categoryId}
 function editBudget(mutator){const b=JSON.parse(JSON.stringify(budget()));mutator(b);state.budgetOverrides[state.month]=b;persist();render()}
 function download(filename,content,mime){const url=URL.createObjectURL(new Blob([content],{type:mime})),a=document.createElement('a');a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-function record(rec,x){state.transactions.push({id:'t'+Date.now()+Math.random().toString(36).slice(2,7),...x});if(rec)state.decisions[state.month+'_'+rec]='confirmed';persist();closeModal();render()}
+function record(rec,x){state.transactions.push({id:'t'+Date.now()+Math.random().toString(36).slice(2,7),...x,createdAt:new Date().toISOString()});if(rec)state.decisions[state.month+'_'+rec]='confirmed';persist();closeModal();render()}
 function confirmRec(id,modify=false){const r=state.recurring.find(x=>x.id===id);if(!r)return;if(modify){txnModal({type:r.type,amount:r.amount,title:r.title,category:r.category,categoryId:r.categoryId,date:state.month+'-'+pad(r.day)},id);return}record(id,{type:r.type,amount:Number(r.amount),title:r.title,category:r.category,categoryId:r.categoryId,date:state.month+'-'+pad(r.day),recurringId:id,recurringMonth:state.month})}
 function getData(el){return el.dataset}
 document.addEventListener('click',e=>{const target=e.target.closest('[data-action]');if(!target)return;const a=target.dataset.action,id=target.dataset.id;
@@ -1658,7 +1694,7 @@ document.addEventListener('change',e=>{if(e.target.id==='homeTagSelect'){homeTag
 document.addEventListener('submit',async e=>{if(e.target.id==='moveCatForm'){e.preventDefault();const c=categoryById(e.target.dataset.id),parentId=document.getElementById('moveCatTarget')?.value,p=categoryById(parentId);if(!c||!p||!c.parentId||p.type!==c.type)return;const sibling=state.categoryDefs.find(x=>x.id!==c.id&&x.parentId===parentId&&x.name.toLocaleLowerCase('it-IT')===c.name.toLocaleLowerCase('it-IT'));if(sibling)return alert('La categoria di destinazione contiene già una sottocategoria con questo nome.');c.parentId=parentId;persist();closeModal();render();return}if(e.target.id==='periodForm'){e.preventDefault();const start=document.getElementById('periodStart').value,end=document.getElementById('periodEnd').value;if(!start||!end||start>end)return alert('La data finale deve essere successiva o uguale a quella iniziale.');state.homeRange={kind:'custom',start,end};persist();closeModal();render();return}if(e.target.id==='favoriteForm'){e.preventDefault();const f=state.favorites.find(x=>x.id===e.target.dataset.id);if(!f)return;const amount=Number(document.getElementById('favAmount').value),title=document.getElementById('favTitle').value.trim(),categoryId=document.getElementById('favCategory').value;if(!title||!Number.isFinite(amount)||amount<=0||!categoryById(categoryId)||categoryById(categoryId).type!==f.type)return alert('Controlla i dati del preferito.');Object.assign(f,{amount,title,categoryId});persist();closeModal();render();return}if(e.target.id==='txnForm'){e.preventDefault();const form=e.target,old=form.dataset.id,rec=form.dataset.recid,amt=Number(document.getElementById('txnAmt').value),title=document.getElementById('txnTitle').value.trim(),note=document.getElementById('txnNote').value.trim(),date=document.getElementById('txnDate').value,category=document.getElementById('txnCat').value;if(!amt||amt<=0||!title||!/^\d{4}-\d{2}-\d{2}$/.test(date))return alert('Compila correttamente tutti i campi obbligatori.');if(!categoryById(category)||categoryById(category).type!==editingType)return alert('Seleziona una categoria valida.');const tagIds=[...document.querySelectorAll('.txn-tag-check:checked')].map(n=>n.value).filter(id=>state.tags.some(t=>t.id===id));const x={type:editingType,amount:amt,title,note,categoryId:category,category:categoryTitle(category),date,tagIds};if(document.getElementById('txnFavorite')?.checked)upsertFavorite(x);if(old&&!rec){const item=state.transactions.find(x=>x.id===old);if(!item)return;Object.assign(item,x);persist();closeModal();render()}else if(form.dataset.isybankId){
   const rowId=form.dataset.isybankId, txId='isy-'+rowId;
   if(!isybankInbox.some(v=>v.id===rowId)||!cloudReady){alert('Riapri la proposta dopo aver verificato la connessione cloud.');return}
-  if(!state.transactions.some(v=>v.id===txId)){state.transactions.push({id:txId,...x});persist()}
+  if(!state.transactions.some(v=>v.id===txId)){state.transactions.push({id:txId,...x,createdAt:new Date().toISOString()});persist()}
   closeModal();tab='isybank';render();
   try{await completeIsybankInbox(rowId);}
   catch(err){alert('Movimento salvato sul dispositivo, ma la conferma nel cloud è ancora in attesa: '+err.message)}

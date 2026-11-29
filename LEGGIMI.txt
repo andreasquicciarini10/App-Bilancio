@@ -1,11 +1,13 @@
-Bilancio v0.2 — Dashboard rinnovata
+Bilancio v0.21.1 — correzione logo
 
-Nuova dashboard con periodo 23 novembre–22 dicembre, scelta da data a data inclusiva, saldo arancione, entrate verdi e uscite rosse, ultimi cinque movimenti e pulsante + centrale.
+Icona corretta: portafoglio bianco con grafico verde su sfondo arancione.
+Tutte le altre funzioni della v0.21.0 restano invariate.
 
-L'app utilizza lo stesso archivio locale della v0.1: i dati già presenti nello stesso browser non vengono azzerati.
+Caricare nella cartella principale di GitHub: index.html, sw.js,
+manifest.webmanifest, icon-192.png, icon-512.png.
+Bilancio_logo_originale.png è solo una copia personale; non va caricata.
 
-Prima di aggiornare, esportare un backup JSON da Impostazioni.
-
-Per aggiornare GitHub Pages: estrarre questo ZIP, poi caricare i file nella cartella principale (root) del repository App-Bilancio sostituendo index.html, sw.js, manifest.webmanifest e gli altri file corrispondenti.
-
-Nota: solo la Dashboard usa intervalli personalizzati per ora; Budget, Statistiche e Ricorrenze usano ancora il mese solare. Il database cloud e la sincronizzazione non sono ancora presenti.
+I riferimenti alle icone e alla cache sono aggiornati per favorire
+il caricamento della nuova versione. Su iPhone l'icona della Home
+potrebbe richiedere la rimozione e la riaggiunta del collegamento.
+Prima di intervenire verificare sincronizzazione e backup JSON.
